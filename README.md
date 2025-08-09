@@ -1,6 +1,6 @@
 # WoWCombatLogSplitTests
 
-Tests for the `WoWCombatLogSplit` project.
+Tests for the [WoWCombatLogSplit](https://github.com/Vladinator/WoWCombatLogSplit) project.
 
 ## Requirements
 
